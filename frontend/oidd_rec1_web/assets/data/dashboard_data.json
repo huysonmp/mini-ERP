@@ -1,0 +1,40 @@
+{
+  "kpis": {
+    "daily_revenue": 45000000,
+    "daily_orders": 156,
+    "daily_customers": 89,
+    "average_order_value": 288462,
+    "inventory_turnover": 8.5,
+    "perfect_order_rate": 94.2,
+    "customer_retention_rate": 78.5,
+    "gross_margin_percent": 32.8
+  },
+  "revenue_trend": [
+    {"date": "2024-11-18", "revenue": 38000000},
+    {"date": "2024-11-19", "revenue": 42000000},
+    {"date": "2024-11-20", "revenue": 39500000},
+    {"date": "2024-11-21", "revenue": 44000000},
+    {"date": "2024-11-22", "revenue": 41000000},
+    {"date": "2024-11-23", "revenue": 43500000},
+    {"date": "2024-11-24", "revenue": 45000000}
+  ],
+  "top_products": [
+    {"name": "Tã Pampers Premium S", "revenue": 12500000, "quantity": 245},
+    {"name": "Sữa Enfamil A+ 900g", "revenue": 11200000, "quantity": 112},
+    {"name": "Bình sữa Comotomo 250ml", "revenue": 8900000, "quantity": 178},
+    {"name": "Khăn ướm Huggies", "revenue": 7600000, "quantity": 380},
+    {"name": "Xe đẩy Aprica Luxuna", "revenue": 6800000, "quantity": 8}
+  ],
+  "branch_performance": [
+    {"branch": "Chi nhánh 1 - Q1", "revenue": 15000000, "orders": 52},
+    {"branch": "Chi nhánh 2 - Q3", "revenue": 12500000, "orders": 41},
+    {"branch": "Chi nhánh 3 - Q7", "revenue": 9800000, "orders": 35},
+    {"branch": "Chi nhánh 4 - Bình Thạnh", "revenue": 7700000, "orders": 28}
+  ],
+  "customer_segments": [
+    {"segment": "VIP", "count": 1250, "revenue": 125000000},
+    {"segment": "Loyal", "count": 3800, "revenue": 89000000},
+    {"segment": "At Risk", "count": 2100, "revenue": 23000000},
+    {"segment": "New", "count": 4200, "revenue": 18000000}
+  ]
+}
