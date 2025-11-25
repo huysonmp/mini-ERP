@@ -1,0 +1,22 @@
+{
+  "monthly_revenue": [
+    {"month": "T1", "revenue": 120000000},
+    {"month": "T2", "revenue": 150000000},
+    {"month": "T3", "revenue": 180000000},
+    {"month": "T4", "revenue": 160000000},
+    {"month": "T5", "revenue": 200000000},
+    {"month": "T6", "revenue": 250000000},
+    {"month": "T7", "revenue": 220000000},
+    {"month": "T8", "revenue": 280000000},
+    {"month": "T9", "revenue": 300000000},
+    {"month": "T10", "revenue": 290000000},
+    {"month": "T11", "revenue": 320000000},
+    {"month": "T12", "revenue": 450000000}
+  ],
+  "category_distribution": [
+    {"category": "Tã bỉm", "value": 40, "color": "#2196F3"},
+    {"category": "Sữa bột", "value": 30, "color": "#4CAF50"},
+    {"category": "Đồ dùng", "value": 15, "color": "#FFC107"},
+    {"category": "Khác", "value": 15, "color": "#9E9E9E"}
+  ]
+}

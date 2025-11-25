@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "total_products": 1240,
+    "low_stock": 15,
+    "out_of_stock": 3,
+    "total_value": 2500000000
+  },
+  "products": [
+    {
+      "id": "P001",
+      "name": "Tã Pampers Premium S",
+      "sku": "TA-PAM-S",
+      "category": "Tã bỉm",
+      "price": 350000,
+      "stock": 450,
+      "unit": "Gói",
+      "status": "In Stock",
+      "image_url": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "P002",
+      "name": "Sữa Enfamil A+ 900g",
+      "sku": "SUA-ENFA-900",
+      "category": "Sữa bột",
+      "price": 890000,
+      "stock": 24,
+      "unit": "Hộp",
+      "status": "Low Stock",
+      "image_url": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "P003",
+      "name": "Bình sữa Comotomo 250ml",
+      "sku": "BINH-COMO-250",
+      "category": "Đồ dùng",
+      "price": 320000,
+      "stock": 120,
+      "unit": "Cái",
+      "status": "In Stock",
+      "image_url": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "P004",
+      "name": "Xe đẩy Aprica Luxuna",
+      "sku": "XE-APRI-LUX",
+      "category": "Xe đẩy",
+      "price": 6500000,
+      "stock": 2,
+      "unit": "Cái",
+      "status": "Low Stock",
+      "image_url": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "P005",
+      "name": "Khăn ướt Huggies (Gói 80)",
+      "sku": "KHAN-HUG-80",
+      "category": "Vệ sinh",
+      "price": 35000,
+      "stock": 0,
+      "unit": "Gói",
+      "status": "Out of Stock",
+      "image_url": "https://via.placeholder.com/150"
+    },
+    {
+      "id": "P006",
+      "name": "Máy hút sữa Medela Pump",
+      "sku": "MAY-MEDELA-P",
+      "category": "Máy móc",
+      "price": 4200000,
+      "stock": 8,
+      "unit": "Bộ",
+      "status": "Low Stock",
+      "image_url": "https://via.placeholder.com/150"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ORD-241125-001",
+    "customer": "Nguyễn Văn A",
+    "total": 1250000,
+    "items": 3,
+    "status": "Completed",
+    "date": "2024-11-25T10:30:00"
+  },
+  {
+    "id": "ORD-241125-002",
+    "customer": "Trần Thị B",
+    "total": 450000,
+    "items": 1,
+    "status": "Pending",
+    "date": "2024-11-25T11:15:00"
+  },
+  {
+    "id": "ORD-241125-003",
+    "customer": "Lê Văn C",
+    "total": 890000,
+    "items": 2,
+    "status": "Shipping",
+    "date": "2024-11-25T12:00:00"
+  },
+  {
+    "id": "ORD-241124-005",
+    "customer": "Phạm Thị D",
+    "total": 2100000,
+    "items": 5,
+    "status": "Cancelled",
+    "date": "2024-11-24T15:45:00"
+  },
+  {
+    "id": "ORD-241124-004",
+    "customer": "Hoàng Văn E",
+    "total": 320000,
+    "items": 1,
+    "status": "Completed",
+    "date": "2024-11-24T09:20:00"
+  }
+]
