@@ -85,7 +85,11 @@ git --version
 # 1. Navigate to project folder
 cd "d:\ok\total\cutebaby\Mini ERP"
 
-# 2. Create backend folder
+# 2. Create dev folder (once)
+mkdir 3_dev
+cd 3_dev
+
+# 3. Create backend folder
 mkdir backend
 cd backend
 
@@ -118,8 +122,8 @@ uvicorn app.main:app --reload --port 8000
 ### Frontend Setup
 
 ```bash
-# 1. Navigate to project folder
-cd "d:\ok\total\cutebaby\Mini ERP"
+# 1. Navigate to dev folder
+cd "d:\ok\total\cutebaby\Mini ERP\3_dev"
 
 # 2. Create Flutter project
 mkdir frontend
@@ -284,7 +288,7 @@ KIOTVIET_RETAILER=
 
 ```bash
 # Terminal 1
-cd "d:\ok\total\cutebaby\Mini ERP\backend"
+cd "d:\ok\total\cutebaby\Mini ERP\3_dev\backend"
 venv\Scripts\activate
 uvicorn app.main:app --reload --port 8000
 
@@ -297,7 +301,7 @@ uvicorn app.main:app --reload --port 8000
 
 ```bash
 # Terminal 2
-cd "d:\ok\total\cutebaby\Mini ERP\frontend\oidd_rec1_flutter"
+cd "d:\ok\total\cutebaby\Mini ERP\3_dev\frontend\oidd_rec1_flutter"
 flutter run -d chrome --web-port 3000
 
 # Should see:

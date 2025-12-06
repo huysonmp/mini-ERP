@@ -33,5 +33,5 @@
 ## 5. Liên kết với các thư mục khác
 
 - `1_urs`: nguồn yêu cầu nghiệp vụ.
-- `frontend/` + backend (sẽ bổ sung): code thực thi.
-- `setup/`: script cài đặt môi trường.
+- `3_dev/frontend` + `3_dev/backend`: code thực thi.
+- `3_dev/setup`: script cài đặt môi trường.

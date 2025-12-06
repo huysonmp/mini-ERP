@@ -627,8 +627,14 @@ flutter doctor
 ### Backend Setup
 
 ```bash
-# 1. Create project folder
+# 1. Go to project root
 cd d:\ok\total\cutebaby\Mini ERP
+
+# 2. Create dev folder (once)
+mkdir 3_dev
+cd 3_dev
+
+# 3. Create backend folder
 mkdir backend
 cd backend
 
@@ -656,8 +662,10 @@ uvicorn app.main:app --reload --port 8000
 ### Frontend Setup
 
 ```bash
-# 1. Create Flutter project
-cd d:\ok\total\cutebaby\Mini ERP
+# 1. Go to dev folder
+cd d:\ok\total\cutebaby\Mini ERP\3_dev
+
+# 2. Create frontend folder
 mkdir frontend
 cd frontend
 
