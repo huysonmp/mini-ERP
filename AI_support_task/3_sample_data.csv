@@ -1,9 +1,0 @@
-TaskID,Project,Title,Domain,Description,Owner,Status,Priority,Weight,Category,CreatedAt,DueDate,LastUpdated,EstHours,ActualHours,Dependencies,Tags,NeedReminder,ReminderDaysBefore,AI_Notes
-T-001,Mini ERP,Thiết kế bảng Tasks,Work,"Thiết kế cấu trúc Google Sheet để AI đọc và quản lý công việc theo Total Leadership",Son,InProgress,High,9,Design,2025-12-08,2025-12-09,,2,,,"AI, SME",No,,,
-T-002,Mini ERP,Tạo thư mục 12_small_business,Work,"Hoàn thiện tài liệu giải pháp SME trong repo",Son,Done,High,8,Dev,2025-12-07,2025-12-07,,3,3,,"SME, docs",No,,,
-T-003,Personal,Review tuần,Self,"Ôn lại các việc đã làm và lên kế hoạch tuần sau",Son,Todo,Medium,6,Planning,2025-12-08,2025-12-14,,1,,,review,Yes,1,"Nên làm vào sáng Chủ Nhật"
-T-004,Family,Ăn tối cùng vợ,Home,"Đặt bàn và đi ăn tối không điện thoại",Son,Todo,High,10,Family,2025-12-08,2025-12-10,,2,,,"life-balance",Yes,0,
-T-005,Community,Cafe với Mentor,Community,"Gặp anh Mentor A để xin lời khuyên về dự án mới",Son,Todo,Medium,5,Networking,2025-12-08,2025-12-15,,2,,,network,No,,,
-T-006,Self,Đăng ký khóa học AI,Self,"Tìm hiểu khóa học Generative AI trên Coursera",Son,Blocked,Low,3,Study,2025-12-05,2025-12-20,,1,,,learning,No,,,"Đang chờ thẻ tín dụng kích hoạt lại"
-T-007,Mini ERP,Code module Inventory,Work,"Viết API nhập kho bằng FastAPI",Team A,Todo,High,9,Dev,2025-12-08,2025-12-12,,8,,,core,No,,,
-T-008,House,Sửa vòi nước bếp,Home,"Gọi thợ sửa vòi nước bị rò rỉ",Son,Todo,Medium,4,Maintenance,2025-12-01,2025-12-05,,0.5,,,admin,Yes,1,"Đã trễ hạn 3 ngày!"

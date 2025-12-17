@@ -1,0 +1,9 @@
+{
+  "markdown-pdf.outputDirectory": "1_urs/_pdf",
+  "markdown-pdf.type": [
+    "pdf"
+  ],
+  "markdown-pdf.styles": [
+    ".vscode/markdown-pdf.css"
+  ]
+}
